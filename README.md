@@ -9,4 +9,4 @@ Full Stack Developer | Java, Spring Boot & Angular
 - 🚀 Working with **microservices**, **REST APIs** and **Kafka**
 - 🎨 Building frontends using **Angular**
 - 🔐 Experience with **JWT authentication** and **role-based access**
-- 📚 Software Engineering student, always learning
+- 📚 Software Engineering student, always learning.
